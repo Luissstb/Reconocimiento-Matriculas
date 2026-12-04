@@ -1,4 +1,4 @@
-# Reconocimiento Automático de Matrículas (ANPR) — Visión por Computador Clásica
+# Reconocimiento Automático de Matrículas mediante vision por computador
 
 Pipeline completo *end-to-end* desarrollado en Python (**OpenCV**, **NumPy** y **Matplotlib**) para localizar placas de matrícula en imágenes reales de vehículos, segmentar sus caracteres bajo condiciones adversas de iluminación y reconocerlos mediante correlación cruzada 2D normalizada multi-ángulo, sin necesidad de *deep learning*.
 
