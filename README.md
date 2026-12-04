@@ -5,13 +5,16 @@ Pipeline completo *end-to-end* desarrollado en Python (**OpenCV**, **NumPy** y *
 ## Demostración Visual del Pipeline
 
 ### 1. Localización y Recorte de la Placa
-![Localización de la placa](assets/01_plate_localization.png)
+![Localización de la placa](<img width="1390" height="692" alt="01_plate_localization" src="https://github.com/user-attachments/assets/46aa41b3-0d5e-4120-9649-f63c71d243e4" />
+)
 
 ### 2. Corrección de Iluminación y Segmentación de Caracteres
-![Segmentación de caracteres](assets/02_character_segmentation.png)
+![Segmentación de caracteres](<img width="808" height="790" alt="02_character_segmentation" src="https://github.com/user-attachments/assets/72382fff-f4b1-4fdd-afc9-cd0e7e8edc30" />
+)
 
 ### 3. Reconocimiento Multi-Ángulo y Bounding Boxes
-![Reconocimiento final](assets/03_final_recognition.png)
+![Reconocimiento final](<img width="990" height="241" alt="03_final_recognition" src="https://github.com/user-attachments/assets/637fa7e0-559a-4a86-b951-53f6386311c6" />
+)
 
 ## Arquitectura y Metodología
 
