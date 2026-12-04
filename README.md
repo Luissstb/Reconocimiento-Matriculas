@@ -15,7 +15,7 @@ Pipeline completo *end-to-end* desarrollado en Python (**OpenCV**, **NumPy** y *
 
 ## Arquitectura y Metodología
 
-1. **Detección de Placa (`src/funcion_segmenta_placa.py`)**: Compresión de rango dinámico logarítmica ($I_{log} = 100 + 20\log(I + 1)$), magnitud de gradiente horizontal de Prewitt ($1/6$), filtrado de orden (percentil 80), umbralización global de Otsu, selección de candidata por menor cociente de desviaciones típicas ($\sigma_{IFM}/\sigma_I$) y delimitación lateral mediante picos de proyecciones verticales suavizadas.
+1. **Detección de Placa (`src/funcion_segmenta_placa.py`)**: Compresión de rango dinámico logarítmica (`I_log = 100 + 20·log(I + 1)`), magnitud de gradiente horizontal de Prewitt (`1/6`), filtrado de orden (percentil 80), umbralización global de Otsu, selección de candidata por menor cociente de desviaciones típicas (`σ_IFM / σ_I`) y delimitación lateral mediante picos de proyecciones verticales suavizadas.
 2. **Segmentación de Caracteres (`src/funcion_segmenta_caracteres_matricula.py`)**: Extracción de la componente roja, filtrado gaussiano y morfológico adaptativo a la resolución, corrección de iluminación por división frente a cierre morfológico (robusta ante sombras fuertes y suciedad), filtrado de componentes en la línea media, descarte automático de la banda azul de la UE y recuperación del grosor real del trazo.
 3. **Reconocimiento por Correlación (`src/funcion_reconoce_caracteres_matricula.py`)**: Ajuste de plantillas (*template matching*) mediante correlación bidimensional normalizada sobre 26 caracteres alfanuméricos evaluados en 7 ángulos de rotación (`-9°` a `+9°`).
 
